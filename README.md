@@ -257,6 +257,7 @@ Gather tools that can help you market your product effectively and grow your aud
 | [Uneed](https://uneed.best)                                                      | Launch platform for products.                                           |
 | [Toolfolio](https://toolfolio.io/)                                               | Tool Directory for digital creators.                                    |
 | [Microlaunch](https://microlaunch.net/)                                          | Community-driven platform for launching and discovering micro-startups. |
+| [SeedTopic](https://seedtopic.com/en/home)                                       | Self-serve Reddit marketing platform with pre-post subreddit rule prechecks and 48h visibility verification. |
 
 ### Email Marketing
 
