@@ -243,6 +243,7 @@ Gather tools that can help you market your product effectively and grow your aud
 | ------------------------------------------------- | --------------------------------- | ------------------ |
 | [Sensor Tower](https://sensortower.com/)          | App store analytics and insights. | Free / Per feature |
 | [Google Trends](https://trends.google.com/trends) | Search analytics and insights.    | Free               |
+| [PostEverywhere](https://posteverywhere.ai)       | Cross-platform social media scheduling and AI content publishing for indie founders. | Paid / Free tools |
 
 ### Launch and Community Platforms
 
