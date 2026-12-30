@@ -243,6 +243,7 @@ Gather tools that can help you market your product effectively and grow your aud
 | ------------------------------------------------- | --------------------------------- | ------------------ |
 | [Sensor Tower](https://sensortower.com/)          | App store analytics and insights. | Free / Per feature |
 | [Google Trends](https://trends.google.com/trends) | Search analytics and insights.    | Free               |
+| [Findadomain.name](https://findadomain.name/domain-cost-calculator) | Live domain availability checker and 5-year TLD & `.ai` renewal-cost calculator (26 extensions, 7 registrars, open CC BY 4.0 dataset). | Free               |
 
 ### Launch and Community Platforms
 
