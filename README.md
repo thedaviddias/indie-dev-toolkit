@@ -281,6 +281,7 @@ Gather tools that can help you market your product effectively and grow your aud
 | [SEMrush](https://semrush.com/) | Comprehensive suite for SEO, content marketing, and competitive research. | Free / $X/month |
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with RSS feeds and 2-way GitHub/Linear/Jira sync.
 
 ## 📝 Project & Product Management
 
