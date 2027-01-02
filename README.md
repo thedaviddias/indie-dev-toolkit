@@ -263,6 +263,7 @@ Gather tools that can help you market your product effectively and grow your aud
 💎 **Top Free Picks**:
 
 - **[Resend](https://resend.com/)** - Email API for developers to send transactional emails (Free / $20/month).
+- **[WhiteLabelSaaS](https://whitelabelsaas.io)** - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and a free reseller margin calculator.
 
 | Tool                                 | Description                                                      | Pricing                               |
 | ------------------------------------ | ---------------------------------------------------------------- | ------------------------------------- |
