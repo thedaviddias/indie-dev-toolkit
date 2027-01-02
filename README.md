@@ -269,6 +269,7 @@ Gather tools that can help you market your product effectively and grow your aud
 | [00](https://www.double-zero.cloud/) | Suite of growth tools for startups and small businesses.         | Free / Pre-order Pro                  |
 | [Loops](https://loops.so/)           | Email marketing platform for sending newsletters and promotions. | Free up to 1,000 contacts / $49/month |
 | [Wraps](https://wraps.dev/)           | Open-Source email platform that sends through your AWS. Automations, templates, broadcasts—you own the infrastructure. | Free / $19/month |
+| [SponsorRadar](https://www.sponsorradar.io) | Podcast and newsletter sponsorship directory for finding verified show sponsors, CPM benchmarks, and 0%-commission direct placements | Freemium |
 
 ### SEO Tools
 
